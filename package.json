@@ -1,18 +1,21 @@
 {
   "name": "clause-and-dagger",
   "version": "1.0.0",
-  "description": "",
+  "description": "Clause & Dagger: Redline City — cinematic corporate crisis strategy game",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "npm run build && npx gh-pages -d dist"
+    "deploy": "npm run build && npx gh-pages -d dist",
+    "verify:phase1": "node scripts/verify.mjs phase1",
+    "verify:phase2": "node scripts/verify.mjs phase2",
+    "verify:phase4": "node scripts/verify.mjs phase4"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "vite": "^8.0.0"
   }
